@@ -20,13 +20,15 @@ export function HowItWorks() {
           От разрозненных документов — к безопасным ИИ-ответам.
         </h2>
       </div>
-      <div className="mt-12 grid gap-px overflow-hidden rounded-md border border-border bg-border sm:grid-cols-2 lg:grid-cols-4">
+      <div className="mt-10 grid gap-3 sm:mt-12 sm:gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {STEPS.map((s, i) => (
-          <div key={s.t} className="bg-card p-6">
-            <div className="mb-3 font-mono text-[11px] tracking-[0.18em] text-accent">
+          <div key={s.t} className="atlas-card-soft p-5 sm:p-6">
+            <span className="atlas-num-chip mb-3">
               {String(i + 1).padStart(2, "0")}
-            </div>
-            <h3 className="text-[15px] font-semibold tracking-tight">{s.t}</h3>
+            </span>
+            <h3 className="text-[14px] font-semibold leading-snug tracking-tight sm:text-[15px]">
+              {s.t}
+            </h3>
             <p className="mt-2 text-[13px] leading-relaxed text-muted-foreground">
               {s.d}
             </p>

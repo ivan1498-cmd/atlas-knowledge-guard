@@ -16,7 +16,7 @@ export function Section({
     <section
       id={id}
       className={cn(
-        "scroll-mt-20 py-20 sm:py-28",
+        "scroll-mt-20 py-16 sm:py-28",
         dark
           ? "bg-surface-dark text-surface-dark-foreground"
           : "bg-background text-foreground",

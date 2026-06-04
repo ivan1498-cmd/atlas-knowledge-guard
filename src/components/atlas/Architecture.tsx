@@ -38,10 +38,10 @@ export function Architecture() {
         </div>
       </div>
 
-      <div className="mt-12 overflow-hidden atlas-card">
+      <div className="mt-10 sm:mt-12 overflow-hidden atlas-card-soft">
         <div className="grid divide-y divide-border lg:grid-cols-5 lg:divide-x lg:divide-y-0">
           {LAYERS.map((layer) => (
-            <div key={layer.l} className="p-5">
+            <div key={layer.l} className="p-4 sm:p-5">
               <div className="mb-3 text-[11px] font-medium uppercase tracking-[0.18em] text-accent">
                 {layer.l}
               </div>
@@ -58,11 +58,16 @@ export function Architecture() {
         </div>
       </div>
 
-      <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="mt-8 grid gap-3 sm:mt-10 sm:gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {CARDS.map((c) => (
-          <div key={c.t} className="atlas-card p-6">
-            <h3 className="text-[15px] font-semibold tracking-tight">{c.t}</h3>
-            <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+          <div key={c.t} className="atlas-card-soft p-5 sm:p-6">
+            <div className="flex items-start gap-3">
+              <span className="atlas-dot mt-1.5 shrink-0" />
+              <h3 className="text-[14px] font-semibold leading-snug tracking-tight sm:text-[15px]">
+                {c.t}
+              </h3>
+            </div>
+            <p className="mt-2 pl-5 text-[13px] leading-relaxed text-muted-foreground sm:text-sm">
               {c.d}
             </p>
           </div>

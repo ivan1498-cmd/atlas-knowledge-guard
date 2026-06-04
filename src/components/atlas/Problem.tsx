@@ -50,14 +50,21 @@ export function Problem() {
           </p>
         </div>
       </div>
-      <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {CARDS.map((c) => (
+      <div className="mt-10 grid gap-3 sm:mt-12 sm:gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {CARDS.map((c, i) => (
           <div
             key={c.t}
-            className="atlas-card p-6"
+            className="atlas-card-soft p-5 sm:p-6"
           >
-            <h3 className="text-base font-semibold tracking-tight">{c.t}</h3>
-            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+            <div className="flex items-start gap-3">
+              <span className="atlas-num-chip shrink-0">
+                {String(i + 1).padStart(2, "0")}
+              </span>
+              <h3 className="text-[15px] font-semibold leading-snug tracking-tight sm:text-base">
+                {c.t}
+              </h3>
+            </div>
+            <p className="mt-3 text-[13px] leading-relaxed text-muted-foreground sm:text-sm">
               {c.d}
             </p>
           </div>

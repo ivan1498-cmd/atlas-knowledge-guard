@@ -65,11 +65,16 @@ export function Quality() {
         </div>
       </div>
 
-      <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="mt-8 grid gap-3 sm:mt-10 sm:gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {CARDS.map((c) => (
-          <div key={c.t} className="atlas-card p-6">
-            <h3 className="text-[15px] font-semibold tracking-tight">{c.t}</h3>
-            <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+          <div key={c.t} className="atlas-card-soft p-5 sm:p-6">
+            <div className="flex items-start gap-3">
+              <span className="atlas-dot mt-1.5 shrink-0" />
+              <h3 className="text-[14px] font-semibold leading-snug tracking-tight sm:text-[15px]">
+                {c.t}
+              </h3>
+            </div>
+            <p className="mt-2 pl-5 text-[13px] leading-relaxed text-muted-foreground sm:text-sm">
               {c.d}
             </p>
           </div>

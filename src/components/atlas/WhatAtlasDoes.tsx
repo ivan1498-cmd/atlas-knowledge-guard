@@ -54,12 +54,15 @@ export function WhatAtlasDoes() {
           {CAPS.map((c) => (
             <div
               key={c.t}
-              className="atlas-card p-5"
+              className="atlas-card-soft p-4 sm:p-5"
             >
-              <h3 className="text-[15px] font-semibold tracking-tight">
-                {c.t}
-              </h3>
-              <p className="mt-2 text-[13px] leading-relaxed text-muted-foreground">
+              <div className="flex items-start gap-3">
+                <span className="atlas-dot mt-2 shrink-0" />
+                <h3 className="text-[14px] font-semibold leading-snug tracking-tight sm:text-[15px]">
+                  {c.t}
+                </h3>
+              </div>
+              <p className="mt-2 pl-5 text-[13px] leading-relaxed text-muted-foreground">
                 {c.d}
               </p>
             </div>

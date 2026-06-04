@@ -1,73 +1,56 @@
+## Goal
 
-# OrgMind Atlas — Single-Page Site Plan
+Make the cards in 7 sections more visually appealing and tighter on mobile. Boost the visibility of the "Примеры вопросов" carousel. No copy changes anywhere.
 
-A serious, enterprise-grade, privacy-first Russian product site. All Russian copy from the spec is preserved verbatim — no rewriting, translating, or "improving".
+## Sections in scope
 
-## 1. Routing & Structure
+1. **Проблема** (`Problem.tsx`)
+2. **Что делает Atlas** (`WhatAtlasDoes.tsx`)
+3. **Контроль качества** (`Quality.tsx`)
+4. **Примеры вопросов** (`ExamplesCarousel.tsx`) — emphasize
+5. **Архитектура** (`Architecture.tsx`)
+6. **Как это работает** (`HowItWorks.tsx`)
+7. **Сценарии** (`UseCases.tsx`)
+8. **Почему OrgMind** (`WhyOrgMind.tsx`)
 
-Single page at `/` with anchor navigation (TanStack Start route `src/routes/index.tsx`). Anchors:
-`#overview`, `#problem`, `#what-atlas-does`, `#privacy`, `#quality`, `#architecture`, `#how-it-works`, `#use-cases`, `#delivery`, `#why-orgmind`, `#difference`, `#contact`.
+## Visual approach (consistent across sections)
 
-Header nav links (per spec): Обзор, Конфиденциальность, Архитектура, Контроль качества, Сценарии, Внедрение, Контакты.
+- **Card styling**: keep current `atlas-card` base; add small refinements — softer rounded corners (`rounded-2xl`), subtle gradient top border or accent corner badge, refined hover lift (shadow + translate-y), light gradient background wash on hover.
+- **Iconography / numbering**: where cards have a clear list (Problem, HowItWorks, UseCases, WhyOrgMind feature cards), add a small accent-colored numeral chip or icon dot in the top-left so cards scan faster.
+- **Color accents**: use existing `--accent` token for chips, hairlines, and the gradient border (already in styles.css). No new color tokens.
+- **Mobile compactness**:
+  - Reduce card padding from `p-6` → `p-4 sm:p-6` (and `p-8` → `p-5 sm:p-8`).
+  - Tighten text spacing (`mt-2`/`mt-3` stays; reduce grid `gap-4` → `gap-3 sm:gap-4`).
+  - Reduce section vertical padding on mobile via Section component check (only if needed; otherwise per-section).
+  - Smaller heading sizes inside cards on mobile where appropriate.
 
-`<html lang="ru">` set in `__root.tsx`.
+## Per-section specifics
 
-## 2. Design System (`src/styles.css`)
+- **Проблема**: cards already have numbered chip; refine chip styling (gradient bg), tighten mobile padding, add hover lift.
+- **Что делает Atlas**: 6 capability cards — add small accent dot/icon to each, soft hover, mobile padding tighten.
+- **Контроль качества**: 9 cards — add accent corner accent and hover state; the "Цикл качества" pill row stays but gets slightly more bounce/contrast.
+- **Примеры вопросов** (emphasize):
+  - Wrap in a more prominent container: gradient background panel, label "Примеры вопросов" enlarged with accent eyebrow chip, soft shadow + ring, slightly larger min-height so it draws attention.
+  - Add subtle pulse/glow on the active example or a stronger accent border.
+- **Архитектура**: cards refined but kept understated (user said "not too posh") — rounded corners, hairline accent top, mobile padding tighten. No heavy gradients here.
+- **Как это работает**: numbered step cards — improve number badge, hover lift, mobile compact.
+- **Сценарии**: 7 use-case cards — accent dot, hover lift, keep the "Ценность" footer but give it a slightly stronger accent treatment.
+- **Почему OrgMind**: the two big stat cards get a richer gradient background and shadow; the 4 feature cards get the same accent-dot treatment as the rest.
 
-"Private Intelligence Console" aesthetic. Restrained enterprise palette via oklch tokens:
+## Out of scope
 
-- `--background`: off-white (~oklch(0.985 0.003 250))
-- `--foreground`: deep navy/near-black (~oklch(0.18 0.03 260))
-- `--surface-dark`: near-black navy for hero / privacy / final CTA
-- `--surface-dark-foreground`: off-white
-- `--card`: white, thin border
-- `--border`: subtle cool gray
-- `--accent` (muted cyan/blue): for links, lines, diagram highlights
-- `--verified` (soft teal/green): for "protected" / verified states only
-- `--muted-foreground`: cool gray
+- All Russian copy stays byte-identical.
+- No changes to Hero, Privacy, Delivery, Difference, FinalCTA, Header, Footer.
+- No new dependencies, no design tokens added.
 
-Typography: Inter (via Google Fonts link in `__root.tsx`). Large confident headings, compact card body. Generous spacing, thin 1px borders, minimal radius (~6px), no gradients/sparkles/3D.
+## Files to edit
 
-## 3. Components (`src/components/atlas/`)
-
-- `Header.tsx` — sticky/fixed, logo "OrgMind Atlas" left, anchor nav right, "Запросить оценку" button, mobile hamburger sheet.
-- `Hero.tsx` — two-column. Right: SVG architecture diagram showing Документы → Индексация → Контроль доступа → Достоверные ответы with nodes (Локально, Частное облако, Контролируемое облако, Источники, Поиск, Контроль качества). Hand-coded SVG, no images.
-- `Problem.tsx` — light, intro + 2×3 card grid + closing line.
-- `WhatAtlasDoes.tsx` — intro + 6 capability cards. Includes example-questions carousel.
-- `ExamplesCarousel.tsx` — embla-carousel (already in shadcn `carousel.tsx`), 2–3 cards desktop / 1 mobile, each card shows Вопрос / Ответ / Источник (source styled as non-clickable reference chip).
-- `Privacy.tsx` — DARK section, 3 deployment cards + security controls checklist + thesis + closing.
-- `Quality.tsx` — light, visual loop SVG (Тестовые вопросы → Поиск источников → Ответ → Проверка → Обратная связь → Улучшение) + 9 quality cards.
-- `Architecture.tsx` — modular diagram + 6 architecture cards.
-- `HowItWorks.tsx` — 8 numbered step cards.
-- `UseCases.tsx` — 7-card grid (3 cols desktop / 1 col mobile), each with Ценность highlight.
-- `Delivery.tsx` — 5-step horizontal timeline desktop, stacked mobile, each step shows Результат block + key thesis.
-- `WhyOrgMind.tsx` — two big metric blocks (6+ лет / 18+ лет) + 4 trust cards.
-- `Difference.tsx` — two-column comparison table (Обычный RAG-чатбот vs OrgMind Atlas).
-- `FinalCTA.tsx` — DARK centered CTA.
-- `Footer.tsx` — brand + 4 columns (Продукт, Развертывание, OrgMind, Доверие) + footer CTA.
-
-All copy pasted verbatim from spec. CTA buttons are presentational (no form submission wiring requested) — they smooth-scroll to `#contact`.
-
-## 4. SEO (`src/routes/index.tsx` `head()`)
-
-- title: `OrgMind Atlas — приватный ИИ-агент для корпоративных знаний`
-- meta description, og:title, og:description per spec
-- canonical: `/` (relative — domain not deployed yet)
-- og:type: website
-- `__root.tsx`: set `<html lang="ru">`, viewport, charset. No og:image (none provided).
-
-## 5. Responsive
-
-Tailwind responsive: max-w ~1200px container, `grid-cols-1 md:grid-cols-2 lg:grid-cols-3`, hero stacks on mobile, header collapses into Sheet, diagrams degrade to stacked cards on mobile.
-
-## 6. Out of Scope
-
-- No backend / form submission (CTAs scroll to contact section).
-- No Lovable Cloud (no data, auth, or storage requirements stated).
-- No real photography or generated imagery — diagrams are hand-coded SVG matching the spec's "no robots/brains/sparkles" rule.
-
-## Technical Notes
-
-- Stack: existing TanStack Start + Tailwind v4 + shadcn (button, card, carousel, sheet).
-- Files to add: ~14 components under `src/components/atlas/`, update `src/routes/index.tsx`, update `src/routes/__root.tsx` (lang + Inter font), extend `src/styles.css` tokens.
-- No new dependencies needed (carousel/sheet already present).
+- `src/components/atlas/Problem.tsx`
+- `src/components/atlas/WhatAtlasDoes.tsx`
+- `src/components/atlas/Quality.tsx`
+- `src/components/atlas/ExamplesCarousel.tsx`
+- `src/components/atlas/Architecture.tsx`
+- `src/components/atlas/HowItWorks.tsx`
+- `src/components/atlas/UseCases.tsx`
+- `src/components/atlas/WhyOrgMind.tsx`
+- Possibly `src/styles.css` — add 1–2 small utility classes (e.g. `atlas-card-hover`, accent-chip gradient) if it reduces repetition. No token changes.

@@ -24,19 +24,24 @@ export function UseCases() {
           департаменты и процессы.
         </p>
       </div>
-      <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="mt-10 grid gap-3 sm:mt-12 sm:gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {CASES.map((c) => (
           <div
             key={c.t}
-            className="flex flex-col atlas-card p-6"
+            className="flex flex-col atlas-card-soft p-5 sm:p-6"
           >
-            <h3 className="text-base font-semibold tracking-tight">{c.t}</h3>
-            <p className="mt-3 flex-1 text-[13px] leading-relaxed text-muted-foreground">
+            <div className="flex items-start gap-3">
+              <span className="atlas-dot mt-2 shrink-0" />
+              <h3 className="text-[15px] font-semibold leading-snug tracking-tight sm:text-base">
+                {c.t}
+              </h3>
+            </div>
+            <p className="mt-3 flex-1 pl-5 text-[13px] leading-relaxed text-muted-foreground">
               {c.d}
             </p>
-            <div className="mt-5 border-t border-border pt-4 text-[13px] leading-relaxed">
-              <span className="font-medium text-accent">Ценность:</span>{" "}
-              <span className="text-foreground">{c.v}</span>
+            <div className="mt-5 rounded-xl border border-accent/20 bg-accent/5 p-3 text-[13px] leading-relaxed">
+              <span className="font-semibold uppercase tracking-wide text-accent text-[11px]">Ценность</span>
+              <p className="mt-1 text-foreground">{c.v}</p>
             </div>
           </div>
         ))}
