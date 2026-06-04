@@ -46,7 +46,8 @@ export function Quality() {
         </div>
       </div>
 
-      <div className="mt-12 atlas-card p-6 sm:p-8">
+      <div className="mt-12 atlas-card p-6 sm:p-8 relative overflow-hidden">
+        <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-accent to-transparent" />
         <div className="mb-4 text-[11px] font-medium uppercase tracking-[0.18em] text-accent">
           Цикл качества
         </div>
