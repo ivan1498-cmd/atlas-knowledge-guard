@@ -50,13 +50,13 @@ export function FinalCTA() {
   return (
     <section
       id="contact"
-      className="scroll-mt-20 bg-surface-dark text-surface-dark-foreground"
+      className="scroll-mt-20 overflow-hidden bg-surface-dark text-surface-dark-foreground"
     >
-      <div className="relative mx-auto w-full max-w-[1100px] px-6 py-24 sm:px-8 sm:py-32">
+      <div className="relative mx-auto w-full max-w-[1100px] px-6 py-20 sm:px-8 sm:py-32">
         <div className="absolute -top-24 right-10 h-72 w-72 rounded-full bg-accent/20 blur-3xl pointer-events-none" />
         <div className="absolute bottom-0 left-10 h-72 w-72 rounded-full bg-verified/10 blur-3xl pointer-events-none" />
-        <div className="relative grid gap-12 lg:grid-cols-[1fr_1.1fr] lg:items-start">
-          <div>
+        <div className="relative grid min-w-0 gap-12 lg:grid-cols-[1fr_1.1fr] lg:items-start">
+          <div className="min-w-0">
             <div className="mb-6 inline-flex items-center gap-2 text-[11px] font-medium uppercase tracking-[0.22em] text-accent">
               <span className="h-px w-6 bg-accent" />
               Контакты
@@ -86,7 +86,7 @@ export function FinalCTA() {
           <form
             onSubmit={onSubmit}
             noValidate
-            className="atlas-card-dark relative p-6 sm:p-8 shadow-glow"
+            className="atlas-card-dark relative w-full min-w-0 p-5 sm:p-8 shadow-glow"
           >
             <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-accent to-transparent" />
             {sent ? (
