@@ -52,7 +52,8 @@ export function Difference() {
             ))}
           </ul>
         </div>
-        <div className="rounded-md border border-foreground bg-foreground p-6 text-background sm:p-8">
+        <div className="relative overflow-hidden rounded-2xl border border-foreground bg-gradient-to-br from-foreground via-foreground to-[oklch(0.18_0.05_260)] p-6 text-background shadow-2xl sm:p-8">
+          <div className="absolute -top-20 -right-20 h-56 w-56 rounded-full bg-accent/25 blur-3xl pointer-events-none" />
           <div className="mb-1 text-[11px] font-medium uppercase tracking-[0.18em] text-accent">
             OrgMind Atlas
           </div>
