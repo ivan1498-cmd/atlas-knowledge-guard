@@ -14,7 +14,7 @@ export function Hero() {
             <span className="h-px w-6 bg-accent" />
             OrgMind Atlas
           </div>
-          <h1 className="text-balance text-4xl font-semibold leading-[1.08] tracking-tight sm:text-5xl lg:text-[3.4rem]">
+          <h1 className="text-balance text-[2rem] font-semibold leading-[1.1] tracking-tight sm:text-5xl lg:text-[3.4rem]">
             <span className="text-gradient-accent">Приватный</span> ИИ-агент для работы с корпоративными знаниями.
           </h1>
           <p className="mt-6 max-w-xl text-[15px] leading-relaxed text-surface-dark-muted">
@@ -37,7 +37,7 @@ export function Hero() {
               </li>
             ))}
           </ul>
-          <div className="mt-9 flex flex-wrap gap-3">
+          <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <Button asChild size="lg" className="rounded-xl bg-accent text-accent-foreground shadow-lg shadow-accent/25 hover:bg-accent/90 hover:shadow-xl transition-all">
               <a href="#contact">Запросить оценку внедрения</a>
             </Button>
