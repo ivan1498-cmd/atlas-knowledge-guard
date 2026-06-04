@@ -56,7 +56,7 @@ export function ExamplesCarousel() {
               key={i}
               className="pl-4 md:basis-1/2 lg:basis-1/3"
             >
-              <div className="flex h-full flex-col rounded-md border border-border bg-card p-6">
+              <div className="flex h-full flex-col atlas-card p-6">
                 <div className="text-[10px] font-mono uppercase tracking-[0.18em] text-muted-foreground">
                   Atlas · ответ
                 </div>
@@ -80,7 +80,7 @@ export function ExamplesCarousel() {
                   <div className="text-[11px] font-medium uppercase tracking-[0.16em] text-muted-foreground">
                     Источник
                   </div>
-                  <div className="mt-2 inline-flex max-w-full items-start gap-2 rounded-sm border border-border bg-muted/60 px-3 py-2 text-[12px] leading-snug text-accent">
+                  <div className="mt-2 inline-flex max-w-full items-start gap-2 rounded-lg border border-border bg-muted/60 px-3 py-2 text-[12px] leading-snug text-accent">
                     <FileText className="mt-0.5 h-3.5 w-3.5 shrink-0" />
                     <span className="underline-offset-2 hover:underline">
                       {c.s}
@@ -92,8 +92,8 @@ export function ExamplesCarousel() {
           ))}
         </CarouselContent>
         <div className="mt-6 flex items-center justify-end gap-2">
-          <CarouselPrevious className="static translate-y-0 rounded-sm" />
-          <CarouselNext className="static translate-y-0 rounded-sm" />
+          <CarouselPrevious className="static translate-y-0 rounded-lg" />
+          <CarouselNext className="static translate-y-0 rounded-lg" />
         </div>
       </Carousel>
     </div>

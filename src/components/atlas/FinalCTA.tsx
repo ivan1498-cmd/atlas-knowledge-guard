@@ -29,7 +29,7 @@ export function FinalCTA() {
           <Button
             asChild
             size="lg"
-            className="rounded-sm bg-accent text-accent-foreground hover:bg-accent/90"
+            className="rounded-xl bg-accent text-accent-foreground shadow-lg shadow-accent/25 hover:bg-accent/90 hover:shadow-xl transition-all"
           >
             <a href="mailto:atlas@orgmind.com">Запросить оценку внедрения</a>
           </Button>
@@ -37,7 +37,7 @@ export function FinalCTA() {
             asChild
             size="lg"
             variant="outline"
-            className="rounded-sm border-surface-dark-border bg-transparent text-surface-dark-foreground hover:bg-white/5 hover:text-surface-dark-foreground"
+            className="rounded-xl border-surface-dark-border bg-white/5 backdrop-blur text-surface-dark-foreground hover:bg-white/5 hover:text-surface-dark-foreground"
           >
             <a href="mailto:atlas@orgmind.com">Обсудить варианты развертывания</a>
           </Button>

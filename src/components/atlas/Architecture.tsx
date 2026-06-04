@@ -38,7 +38,7 @@ export function Architecture() {
         </div>
       </div>
 
-      <div className="mt-12 overflow-hidden rounded-md border border-border bg-card">
+      <div className="mt-12 overflow-hidden atlas-card">
         <div className="grid divide-y divide-border lg:grid-cols-5 lg:divide-x lg:divide-y-0">
           {LAYERS.map((layer) => (
             <div key={layer.l} className="p-5">
@@ -60,7 +60,7 @@ export function Architecture() {
 
       <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {CARDS.map((c) => (
-          <div key={c.t} className="rounded-md border border-border bg-card p-6">
+          <div key={c.t} className="atlas-card p-6">
             <h3 className="text-[15px] font-semibold tracking-tight">{c.t}</h3>
             <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
               {c.d}

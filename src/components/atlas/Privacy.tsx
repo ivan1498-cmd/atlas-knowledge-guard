@@ -87,7 +87,7 @@ export function Privacy() {
         </div>
       </div>
 
-      <div className="mt-10 rounded-md border border-surface-dark-border bg-[oklch(0.21_0.03_260)] p-6 sm:p-8">
+      <div className="mt-10 atlas-card-dark p-6 sm:p-8">
         <div className="flex items-start gap-4">
           <ShieldCheck className="mt-0.5 h-6 w-6 shrink-0 text-verified" />
           <p className="text-lg font-medium leading-snug text-surface-dark-foreground sm:text-xl">
@@ -112,7 +112,7 @@ export function Privacy() {
         {DEPLOYMENTS.map((d) => (
           <div
             key={d.t}
-            className="flex flex-col rounded-md border border-surface-dark-border bg-[oklch(0.21_0.03_260)] p-6"
+            className="flex flex-col atlas-card-dark p-6"
           >
             <h3 className="text-lg font-semibold tracking-tight">{d.t}</h3>
             <p className="mt-2 text-[12px] uppercase tracking-[0.16em] text-accent">

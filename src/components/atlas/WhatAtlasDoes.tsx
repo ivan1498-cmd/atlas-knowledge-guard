@@ -54,7 +54,7 @@ export function WhatAtlasDoes() {
           {CAPS.map((c) => (
             <div
               key={c.t}
-              className="rounded-md border border-border bg-card p-5"
+              className="atlas-card p-5"
             >
               <h3 className="text-[15px] font-semibold tracking-tight">
                 {c.t}

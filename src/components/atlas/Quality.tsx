@@ -46,14 +46,15 @@ export function Quality() {
         </div>
       </div>
 
-      <div className="mt-12 rounded-md border border-border bg-card p-6 sm:p-8">
+      <div className="mt-12 atlas-card p-6 sm:p-8 relative overflow-hidden">
+        <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-accent to-transparent" />
         <div className="mb-4 text-[11px] font-medium uppercase tracking-[0.18em] text-accent">
           Цикл качества
         </div>
         <div className="flex flex-wrap items-center gap-x-2 gap-y-3">
           {LOOP.map((step, i) => (
             <div key={step} className="flex items-center gap-2">
-              <div className="rounded-sm border border-border bg-muted/60 px-3 py-2 text-[13px] font-medium text-foreground">
+              <div className="rounded-lg border border-border bg-muted/60 px-3 py-2 text-[13px] font-medium text-foreground">
                 {step}
               </div>
               {i < LOOP.length - 1 && (
@@ -66,7 +67,7 @@ export function Quality() {
 
       <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {CARDS.map((c) => (
-          <div key={c.t} className="rounded-md border border-border bg-card p-6">
+          <div key={c.t} className="atlas-card p-6">
             <h3 className="text-[15px] font-semibold tracking-tight">{c.t}</h3>
             <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
               {c.d}

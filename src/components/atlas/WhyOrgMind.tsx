@@ -24,17 +24,17 @@ export function WhyOrgMind() {
       </div>
 
       <div className="mt-10 grid gap-4 sm:grid-cols-2">
-        <div className="rounded-md border border-border bg-card p-8">
+        <div className="atlas-card p-8">
           <div className="text-5xl font-semibold tracking-tight sm:text-6xl">
-            6+ <span className="text-accent">лет</span>
+            <span className="text-gradient-accent">6+</span> <span className="text-accent">лет</span>
           </div>
           <p className="mt-3 text-sm text-muted-foreground">
             создания и внедрения ИИ-продуктов
           </p>
         </div>
-        <div className="rounded-md border border-border bg-card p-8">
+        <div className="atlas-card p-8">
           <div className="text-5xl font-semibold tracking-tight sm:text-6xl">
-            18+ <span className="text-accent">лет</span>
+            <span className="text-gradient-accent">18+</span> <span className="text-accent">лет</span>
           </div>
           <p className="mt-3 text-sm text-muted-foreground">
             разработки и поставки программных решений
@@ -62,7 +62,7 @@ export function WhyOrgMind() {
 
       <div className="mt-10 grid gap-4 sm:grid-cols-2">
         {CARDS.map((c) => (
-          <div key={c.t} className="rounded-md border border-border bg-card p-6">
+          <div key={c.t} className="atlas-card p-6">
             <h3 className="text-base font-semibold tracking-tight">{c.t}</h3>
             <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
               {c.d}

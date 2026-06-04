@@ -45,7 +45,7 @@ export function Footer() {
         <div className="grid gap-12 lg:grid-cols-[1.4fr_2fr]">
           <div>
             <div className="flex items-center gap-2 font-semibold tracking-tight">
-              <span className="grid h-7 w-7 place-items-center rounded-sm bg-foreground text-background text-[11px] font-bold">
+              <span className="grid h-7 w-7 place-items-center rounded-lg bg-gradient-to-br from-foreground to-[oklch(0.30_0.05_260)] text-background shadow-md text-[11px] font-bold">
                 OM
               </span>
               <span>OrgMind Atlas</span>
@@ -58,7 +58,7 @@ export function Footer() {
               и структурированную информацию с развертыванием под контролем
               клиента, гибкой архитектурой и встроенным контролем качества.
             </p>
-            <Button asChild className="mt-6 rounded-sm">
+            <Button asChild className="mt-6 rounded-lg">
               <a href="#contact">Запросить оценку внедрения</a>
             </Button>
           </div>
