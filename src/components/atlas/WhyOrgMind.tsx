@@ -23,8 +23,9 @@ export function WhyOrgMind() {
         </p>
       </div>
 
-      <div className="mt-10 grid gap-4 sm:grid-cols-2">
-        <div className="atlas-card p-8">
+      <div className="mt-10 grid gap-3 sm:gap-4 sm:grid-cols-2">
+        <div className="atlas-card-soft relative overflow-hidden p-6 sm:p-8">
+          <div aria-hidden className="pointer-events-none absolute -top-16 -right-16 h-48 w-48 rounded-full opacity-25 blur-3xl" style={{ background: "var(--gradient-accent)" }} />
           <div className="text-5xl font-semibold tracking-tight sm:text-6xl">
             <span className="text-gradient-accent">6+</span> <span className="text-accent">лет</span>
           </div>
@@ -32,7 +33,8 @@ export function WhyOrgMind() {
             создания и внедрения ИИ-продуктов
           </p>
         </div>
-        <div className="atlas-card p-8">
+        <div className="atlas-card-soft relative overflow-hidden p-6 sm:p-8">
+          <div aria-hidden className="pointer-events-none absolute -top-16 -right-16 h-48 w-48 rounded-full opacity-25 blur-3xl" style={{ background: "var(--gradient-accent)" }} />
           <div className="text-5xl font-semibold tracking-tight sm:text-6xl">
             <span className="text-gradient-accent">18+</span> <span className="text-accent">лет</span>
           </div>
@@ -60,11 +62,16 @@ export function WhyOrgMind() {
         </ul>
       </div>
 
-      <div className="mt-10 grid gap-4 sm:grid-cols-2">
+      <div className="mt-8 grid gap-3 sm:mt-10 sm:gap-4 sm:grid-cols-2">
         {CARDS.map((c) => (
-          <div key={c.t} className="atlas-card p-6">
-            <h3 className="text-base font-semibold tracking-tight">{c.t}</h3>
-            <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+          <div key={c.t} className="atlas-card-soft p-5 sm:p-6">
+            <div className="flex items-start gap-3">
+              <span className="atlas-dot mt-2 shrink-0" />
+              <h3 className="text-[15px] font-semibold leading-snug tracking-tight sm:text-base">
+                {c.t}
+              </h3>
+            </div>
+            <p className="mt-2 pl-5 text-[13px] leading-relaxed text-muted-foreground sm:text-sm">
               {c.d}
             </p>
           </div>

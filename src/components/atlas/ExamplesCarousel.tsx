@@ -5,7 +5,7 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from "@/components/ui/carousel";
-import { FileText } from "lucide-react";
+import { FileText, Sparkles } from "lucide-react";
 
 const CARDS = [
   {
@@ -37,10 +37,27 @@ const CARDS = [
 
 export function ExamplesCarousel() {
   return (
-    <div>
-      <div className="mb-6 flex items-end justify-between gap-6">
+    <div className="relative overflow-hidden rounded-3xl border border-border bg-gradient-to-br from-card via-background to-muted/40 p-5 shadow-[var(--shadow-card)] sm:p-8">
+      <div
+        aria-hidden
+        className="pointer-events-none absolute -top-24 -right-16 h-64 w-64 rounded-full opacity-30 blur-3xl"
+        style={{ background: "var(--gradient-accent)" }}
+      />
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-x-0 top-0 h-px"
+        style={{
+          background:
+            "linear-gradient(90deg, transparent, color-mix(in oklab, var(--color-accent) 70%, transparent), transparent)",
+        }}
+      />
+      <div className="relative mb-6 flex flex-col gap-3 sm:mb-8 sm:flex-row sm:items-end sm:justify-between">
         <div>
-          <h3 className="text-xl font-semibold tracking-tight sm:text-2xl">
+          <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-accent/30 bg-accent/10 px-3 py-1 text-[11px] font-medium uppercase tracking-[0.18em] text-accent">
+            <Sparkles className="h-3 w-3" />
+            Примеры
+          </div>
+          <h3 className="text-2xl font-semibold tracking-tight sm:text-3xl">
             Примеры вопросов
           </h3>
           <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground">
@@ -56,7 +73,7 @@ export function ExamplesCarousel() {
               key={i}
               className="pl-4 md:basis-1/2 lg:basis-1/3"
             >
-              <div className="flex h-full flex-col atlas-card p-6">
+              <div className="flex h-full flex-col atlas-card-soft p-5 sm:p-6">
                 <div className="text-[10px] font-mono uppercase tracking-[0.18em] text-muted-foreground">
                   Atlas · ответ
                 </div>
