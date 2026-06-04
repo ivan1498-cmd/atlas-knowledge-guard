@@ -15,7 +15,7 @@ export function Hero() {
             OrgMind Atlas
           </div>
           <h1 className="text-balance text-4xl font-semibold leading-[1.08] tracking-tight sm:text-5xl lg:text-[3.4rem]">
-            Приватный ИИ-агент для работы с корпоративными знаниями.
+            <span className="text-gradient-accent">Приватный</span> ИИ-агент для работы с корпоративными знаниями.
           </h1>
           <p className="mt-6 max-w-xl text-[15px] leading-relaxed text-surface-dark-muted">
             Atlas превращает неструктурированные документы компании в удобный
