@@ -19,7 +19,7 @@ export function Header() {
     <header className="sticky top-0 z-50 border-b border-border bg-background/85 backdrop-blur">
       <div className="mx-auto flex h-16 w-full max-w-[1200px] items-center justify-between px-6 sm:px-8">
         <a href="#overview" className="flex items-center gap-2 font-semibold tracking-tight">
-          <span className="grid h-7 w-7 place-items-center rounded-sm bg-foreground text-background text-[11px] font-bold">
+          <span className="grid h-7 w-7 place-items-center rounded-lg bg-gradient-to-br from-foreground to-[oklch(0.30_0.05_260)] text-background shadow-md text-[11px] font-bold">
             OM
           </span>
           <span className="text-[15px]">OrgMind Atlas</span>
@@ -36,12 +36,12 @@ export function Header() {
           ))}
         </nav>
         <div className="flex items-center gap-2">
-          <Button asChild size="sm" className="hidden md:inline-flex rounded-sm">
+          <Button asChild size="sm" className="hidden md:inline-flex rounded-lg">
             <a href="#contact">Запросить оценку</a>
           </Button>
           <button
             type="button"
-            className="grid h-9 w-9 place-items-center rounded-sm border border-border lg:hidden"
+            className="grid h-9 w-9 place-items-center rounded-lg border border-border lg:hidden"
             onClick={() => setOpen((v) => !v)}
             aria-label="Меню"
           >
@@ -61,12 +61,12 @@ export function Header() {
               key={n.href}
               href={n.href}
               onClick={() => setOpen(false)}
-              className="rounded-sm px-2 py-2 text-sm text-muted-foreground hover:bg-muted hover:text-foreground"
+              className="rounded-lg px-2 py-2 text-sm text-muted-foreground hover:bg-muted hover:text-foreground"
             >
               {n.label}
             </a>
           ))}
-          <Button asChild className="mt-3 rounded-sm" onClick={() => setOpen(false)}>
+          <Button asChild className="mt-3 rounded-lg" onClick={() => setOpen(false)}>
             <a href="#contact">Запросить оценку</a>
           </Button>
         </nav>

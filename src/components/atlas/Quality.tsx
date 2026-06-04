@@ -53,7 +53,7 @@ export function Quality() {
         <div className="flex flex-wrap items-center gap-x-2 gap-y-3">
           {LOOP.map((step, i) => (
             <div key={step} className="flex items-center gap-2">
-              <div className="rounded-sm border border-border bg-muted/60 px-3 py-2 text-[13px] font-medium text-foreground">
+              <div className="rounded-lg border border-border bg-muted/60 px-3 py-2 text-[13px] font-medium text-foreground">
                 {step}
               </div>
               {i < LOOP.length - 1 && (
