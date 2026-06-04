@@ -38,14 +38,14 @@ export function Hero() {
             ))}
           </ul>
           <div className="mt-9 flex flex-wrap gap-3">
-            <Button asChild size="lg" className="rounded-sm bg-accent text-accent-foreground hover:bg-accent/90">
+            <Button asChild size="lg" className="rounded-xl bg-accent text-accent-foreground shadow-lg shadow-accent/25 hover:bg-accent/90 hover:shadow-xl transition-all">
               <a href="#contact">Запросить оценку внедрения</a>
             </Button>
             <Button
               asChild
               size="lg"
               variant="outline"
-              className="rounded-sm border-surface-dark-border bg-transparent text-surface-dark-foreground hover:bg-white/5 hover:text-surface-dark-foreground"
+              className="rounded-xl border-surface-dark-border bg-white/5 backdrop-blur text-surface-dark-foreground hover:bg-white/5 hover:text-surface-dark-foreground"
             >
               <a href="#privacy">Как Atlas защищает данные</a>
             </Button>

@@ -28,7 +28,7 @@ export function UseCases() {
         {CASES.map((c) => (
           <div
             key={c.t}
-            className="flex flex-col rounded-md border border-border bg-card p-6"
+            className="flex flex-col atlas-card p-6"
           >
             <h3 className="text-base font-semibold tracking-tight">{c.t}</h3>
             <p className="mt-3 flex-1 text-[13px] leading-relaxed text-muted-foreground">

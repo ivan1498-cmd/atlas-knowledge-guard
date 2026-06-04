@@ -56,7 +56,7 @@ export function ExamplesCarousel() {
               key={i}
               className="pl-4 md:basis-1/2 lg:basis-1/3"
             >
-              <div className="flex h-full flex-col rounded-md border border-border bg-card p-6">
+              <div className="flex h-full flex-col atlas-card p-6">
                 <div className="text-[10px] font-mono uppercase tracking-[0.18em] text-muted-foreground">
                   Atlas · ответ
                 </div>

@@ -46,7 +46,7 @@ export function Quality() {
         </div>
       </div>
 
-      <div className="mt-12 rounded-md border border-border bg-card p-6 sm:p-8">
+      <div className="mt-12 atlas-card p-6 sm:p-8">
         <div className="mb-4 text-[11px] font-medium uppercase tracking-[0.18em] text-accent">
           Цикл качества
         </div>
@@ -66,7 +66,7 @@ export function Quality() {
 
       <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {CARDS.map((c) => (
-          <div key={c.t} className="rounded-md border border-border bg-card p-6">
+          <div key={c.t} className="atlas-card p-6">
             <h3 className="text-[15px] font-semibold tracking-tight">{c.t}</h3>
             <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
               {c.d}

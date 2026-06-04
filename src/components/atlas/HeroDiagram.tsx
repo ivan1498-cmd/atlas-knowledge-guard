@@ -1,6 +1,6 @@
 export function HeroDiagram() {
   return (
-    <div className="relative overflow-hidden rounded-md border border-surface-dark-border bg-[oklch(0.21_0.03_260)] p-6 sm:p-8">
+    <div className="relative overflow-hidden atlas-card-dark p-6 sm:p-8">
       <div className="absolute inset-0 [background-image:linear-gradient(to_right,oklch(1_0_0/4%)_1px,transparent_1px),linear-gradient(to_bottom,oklch(1_0_0/4%)_1px,transparent_1px)] [background-size:32px_32px] pointer-events-none" />
       <div className="relative">
         <div className="mb-6 flex items-center gap-2 text-[11px] uppercase tracking-[0.2em] text-surface-dark-muted">

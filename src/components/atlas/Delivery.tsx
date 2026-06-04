@@ -34,7 +34,7 @@ export function Delivery() {
         {STEPS.map((s, i) => (
           <div
             key={s.t}
-            className="relative flex flex-col rounded-md border border-border bg-card p-6"
+            className="relative flex flex-col atlas-card p-6"
           >
             <div className="mb-3 font-mono text-[11px] tracking-[0.18em] text-accent">
               ШАГ {String(i + 1).padStart(2, "0")}

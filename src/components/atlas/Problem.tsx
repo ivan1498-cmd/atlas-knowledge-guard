@@ -54,7 +54,7 @@ export function Problem() {
         {CARDS.map((c) => (
           <div
             key={c.t}
-            className="rounded-md border border-border bg-card p-6"
+            className="atlas-card p-6"
           >
             <h3 className="text-base font-semibold tracking-tight">{c.t}</h3>
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">

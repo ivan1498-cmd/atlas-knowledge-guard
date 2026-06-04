@@ -36,7 +36,7 @@ export function Difference() {
         </h2>
       </div>
       <div className="mt-12 grid gap-4 lg:grid-cols-2">
-        <div className="rounded-md border border-border bg-card p-6 sm:p-8">
+        <div className="atlas-card p-6 sm:p-8">
           <div className="mb-1 text-[11px] font-medium uppercase tracking-[0.18em] text-muted-foreground">
             Обычный RAG-чатбот
           </div>
