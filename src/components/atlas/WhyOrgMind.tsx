@@ -26,7 +26,7 @@ export function WhyOrgMind() {
       <div className="mt-10 grid gap-4 sm:grid-cols-2">
         <div className="atlas-card p-8">
           <div className="text-5xl font-semibold tracking-tight sm:text-6xl">
-            6+ <span className="text-accent">лет</span>
+            <span className="text-gradient-accent">6+</span> <span className="text-accent">лет</span>
           </div>
           <p className="mt-3 text-sm text-muted-foreground">
             создания и внедрения ИИ-продуктов
@@ -34,7 +34,7 @@ export function WhyOrgMind() {
         </div>
         <div className="atlas-card p-8">
           <div className="text-5xl font-semibold tracking-tight sm:text-6xl">
-            18+ <span className="text-accent">лет</span>
+            <span className="text-gradient-accent">18+</span> <span className="text-accent">лет</span>
           </div>
           <p className="mt-3 text-sm text-muted-foreground">
             разработки и поставки программных решений
